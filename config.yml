@@ -1,6 +1,6 @@
 # Configuración de fdroidserver. Las contraseñas y la clave NO están aquí:
 # GitHub Actions las pone como variables de entorno desde los secretos del repositorio.
-repo_url: https://3gr3g0r.github.io/fdroid/repo
+repo_url: https://proyectos-akashico.github.io/fdroid/repo
 repo_name: Proyectos Akashico
 repo_description: >-
   Aplicaciones Android de Proyectos Akashico. Se actualiza solo cada vez que se
@@ -16,6 +16,6 @@ repo_keyalias: repokey
 keystore: keystore.p12
 keystorepass: {env: FDROID_KEY_PASS}
 keypass: {env: FDROID_KEY_PASS}
-keydname: CN=Repositorio F-Droid 3gr3g0r, O=3gr3g0r
+keydname: CN=Repositorio F-Droid Proyectos Akashico, O=Proyectos Akashico
 
 # El SDK de Android se toma de la variable ANDROID_HOME.

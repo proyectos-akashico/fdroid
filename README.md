@@ -4,7 +4,7 @@ Repositorio F-Droid con las apps de Android de Proyectos Akashico. GitHub Action
 índice y lo publica en GitHub Pages cada vez que llega un APK nuevo.
 
 **Dirección para agregar en F-Droid / Droid-ify / Neo Store:**
-`https://3gr3g0r.github.io/fdroid/repo` (la página https://3gr3g0r.github.io/fdroid/ tiene un código QR).
+`https://proyectos-akashico.github.io/fdroid/repo` (la página https://proyectos-akashico.github.io/fdroid/ tiene un código QR).
 
 ## Apps
 | App | Paquete | Código |
