@@ -1,0 +1,16 @@
+Categories:
+  - Theming
+  - System
+License: Proprietary
+AuthorName: Proyectos Akashico
+Name: Sistema Akashico
+Summary: Lanzador minimalista con el estilo Misterios que sugiere apps según dónde estás
+Description: |-
+  Pantalla de inicio minimalista a pantalla completa, en azul noche y turquesa.
+
+  * Reloj, fecha y clima (Open-Meteo)
+  * Apps sugeridas según el lugar: marca Casa, Oficina, etc. y elige qué apps ver en cada uno
+  * Aprende qué apps abres en cada lugar y a qué hora (todo queda en el teléfono)
+  * Favoritos, cajón de apps con búsqueda sin tildes y apps ocultas
+  * Panel de notificaciones propio
+  * Gestos: deslizar arriba para las apps, abajo para los avisos, doble toque para la cortina
