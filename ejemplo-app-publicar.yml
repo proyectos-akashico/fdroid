@@ -70,7 +70,7 @@ jobs:
           mkdir -p ~/.ssh && echo "$DEPLOY_KEY" > ~/.ssh/fdroid && chmod 600 ~/.ssh/fdroid
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/fdroid -o StrictHostKeyChecking=accept-new"
           git clone --depth 1 git@github.com:3gr3g0r/fdroid.git fdroid
-          cp "$APK" fdroid/repo/
+          mkdir -p fdroid/repo && cp "$APK" fdroid/repo/
           cd fdroid
           # Conserva sólo las últimas versiones de esta app
           ls repo/"$PAQUETE"_*.apk | sort -t_ -k2 -n | head -n -"$CONSERVAR" | xargs -r git rm -q
