@@ -1,0 +1,59 @@
+# Regenera y firma el índice F-Droid y lo publica en GitHub Pages cada vez que cambia algo
+# en main (por ejemplo, cuando el flujo de una app sube un APK nuevo a repo/).
+name: Publicar repositorio F-Droid
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Instalar fdroidserver
+        run: pip install --quiet fdroidserver==2.4.6
+
+      - name: Generar y firmar el índice
+        env:
+          FDROID_KEYSTORE: ${{ secrets.FDROID_KEYSTORE }}
+          FDROID_KEY_PASS: ${{ secrets.FDROID_KEY_PASS }}
+        run: |
+          echo "$FDROID_KEYSTORE" | base64 -d > keystore.p12
+          chmod 600 keystore.p12 config.yml
+          mkdir -p repo/icons archive/icons
+          cp icono.png repo/icons/ && cp icono.png archive/icons/
+          fdroid update
+          rm -f keystore.p12
+
+      - name: Armar el sitio
+        run: |
+          mkdir _site
+          cp -r repo _site/repo
+          cp -r archive _site/archive
+          cp pagina/index.html _site/index.html
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

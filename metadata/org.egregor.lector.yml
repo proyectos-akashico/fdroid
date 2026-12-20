@@ -1,0 +1,16 @@
+Categories:
+  - Reading
+License: Proprietary
+AuthorName: 3gr3g0r
+Name: Lector kDrive
+Summary: Lector de EPUB y PDF con kDrive como nube y Calibre como catálogo
+Description: |-
+  Lector de libros electrónicos que muestra la biblioteca de Calibre guardada en
+  kDrive (Infomaniak) y descarga los libros a pedido.
+
+  * Portadas, búsqueda, filtros y exploración por autor, serie, etiqueta e idioma
+  * Número de página, ajustes de letra, márgenes y temas
+  * Marcadores, subrayados y notas exportables
+  * Diccionario de la RAE, Wikipedia y lectura en voz alta
+  * Visor de PDF propio
+  * Sincroniza el progreso entre dispositivos y con Calibre

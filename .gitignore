@@ -1,0 +1,12 @@
+# Todo lo que genera fdroidserver se reconstruye en GitHub Actions
+/repo/*
+!/repo/*.apk
+/archive/
+/tmp/
+/build/
+/stats/
+/unsigned/
+/_site/
+keystore.p12
+*.pass
+/repo/icons*/
