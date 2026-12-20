@@ -1,6 +1,6 @@
-# Repositorio F-Droid de 3gr3g0r
+# Repositorio F-Droid de Proyectos Akashico
 
-Repositorio F-Droid personal con mis apps de Android. GitHub Actions regenera y firma el
+Repositorio F-Droid con las apps de Android de Proyectos Akashico. GitHub Actions regenera y firma el
 índice y lo publica en GitHub Pages cada vez que llega un APK nuevo.
 
 **Dirección para agregar en F-Droid / Droid-ify / Neo Store:**

@@ -1,12 +1,12 @@
 # Configuración de fdroidserver. Las contraseñas y la clave NO están aquí:
 # GitHub Actions las pone como variables de entorno desde los secretos del repositorio.
 repo_url: https://3gr3g0r.github.io/fdroid/repo
-repo_name: Apps de 3gr3g0r
+repo_name: Proyectos Akashico
 repo_description: >-
-  Repositorio personal de aplicaciones Android. Se actualiza solo cada vez que se
+  Aplicaciones Android de Proyectos Akashico. Se actualiza solo cada vez que se
   publica una versión nueva de alguna app.
 repo_icon: icono.png
-archive_name: Apps de 3gr3g0r (versiones antiguas)
+archive_name: Proyectos Akashico (versiones antiguas)
 archive_description: Versiones anteriores de las apps del repositorio.
 archive_icon: icono.png
 
