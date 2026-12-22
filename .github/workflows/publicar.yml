@@ -49,7 +49,7 @@ jobs:
           mkdir _site
           cp -r repo _site/repo
           cp -r archive _site/archive
-          cp pagina/index.html _site/index.html
+          cp -r pagina/. _site/
 
       - uses: actions/upload-pages-artifact@v4
         with:

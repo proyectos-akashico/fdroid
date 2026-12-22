@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Jornada · Privacidad</title>
+<style>
+  body { background:#030605; color:#d4f7e0; font:16px/1.6 system-ui, sans-serif; margin:0; padding:32px 20px; }
+  main { max-width:680px; margin:auto; }
+  h1 { color:#6feda0; margin-bottom:4px; } h2 { color:#5ed3f5; font-size:1.1em; margin-top:28px; }
+  p, li { color:#b9dcc6; } a { color:#5ed3f5; } code { color:#6feda0; }
+</style>
+</head>
+<body><main>
+<h1>Mi Jornada</h1>
+<p>App Android para llevar el control de las horas de trabajo: compara el horario que cada persona
+anota con los comprobantes de asistencia de Bnovus que llegan a su Gmail. Se distribuye en el
+repositorio F-Droid de <a href="../">Proyectos Akashico</a>.</p>
+
+<h2 id="privacidad">Política de privacidad</h2>
+<p>Actualizada el 22 de diciembre de 2026.</p>
+<ul>
+  <li><strong>Qué lee:</strong> con el permiso de solo lectura de Gmail (<code>gmail.readonly</code>) la app
+    busca únicamente los correos enviados por <code>noreply@bnovus.cl</code> y extrae de ellos la fecha y la
+    hora de cada marca de asistencia. No lee, guarda ni procesa ningún otro correo.</li>
+  <li><strong>Dónde quedan los datos:</strong> las marcas, el horario y los ajustes se guardan solo en el
+    teléfono. La app no tiene servidor propio y no envía datos a terceros; solo se comunica con Google
+    para leer esos correos.</li>
+  <li><strong>Credenciales:</strong> el permiso de Google (o la contraseña de aplicación, si se usa IMAP)
+    se guarda cifrado con el almacén de claves de Android y nunca sale del teléfono.</li>
+  <li><strong>Sin publicidad ni analítica:</strong> la app no incluye anuncios, rastreadores ni estadísticas de uso.</li>
+  <li><strong>Revocar el acceso:</strong> en la app (Ajustes → Desconectar), en
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, o desinstalándola,
+    lo que borra todos sus datos.</li>
+</ul>
+<p>El uso de la información recibida de las API de Google se ajusta a la
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>,
+incluidos los requisitos de uso limitado.</p>
+
+<h2>Contacto</h2>
+<p>Dudas sobre esta app: abrir un aviso en <a href="https://github.com/proyectos-akashico/fdroid/issues">github.com/proyectos-akashico/fdroid</a>.</p>
+</main></body>
+</html>
