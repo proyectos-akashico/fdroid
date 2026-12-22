@@ -1,0 +1,20 @@
+Categories:
+  - Time
+License: Proprietary
+AuthorName: Proyectos Akashico
+Name: Mi Jornada
+Summary: Horas de trabajo con tu horario frente a las marcas de Bnovus en Gmail
+WebSite: https://proyectos-akashico.github.io/fdroid/mi-jornada/
+Description: |-
+  Lleva el control de tus horas de trabajo: anota tu horario y compáralo con las
+  marcas de asistencia de Bnovus que llegan a tu Gmail.
+
+  * Horas de hoy, salida estimada y saldo de la semana y del mes
+  * Tres jornadas semanales (A, B y C) con rotación fija o de varias semanas
+  * Feriados de Chile automáticos, feriados propios, vacaciones y días libres
+  * Marcas en feriados como horas extra (opcional)
+  * Agregar, corregir o anular marcas a mano
+  * Exportación a CSV y widget para la pantalla de inicio
+  * Gmail con permiso de solo lectura (Google) o contraseña de aplicación (IMAP)
+
+  Los datos quedan solo en el teléfono.

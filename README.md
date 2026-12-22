@@ -11,6 +11,7 @@ Repositorio F-Droid con las apps de Android de Proyectos Akashico. GitHub Action
 |-----|---------|--------|
 | Biblioteca Akashico | `org.egregor.lector` | privado |
 | Sistema Akashico | `org.egregor.akashico` | privado |
+| Mi Jornada | `org.egregor.mijornada` | privado |
 
 ## Cómo llega una versión nueva
 1. En el proyecto de la app se crea una etiqueta `vX.Y.Z` y se sube a GitHub.
